@@ -705,7 +705,14 @@
     },
     "15.1.2044.12": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*",
-        "cves": []
+        "cves": [
+            {
+                "cvss": 8.4,
+                "id": "CVE-2020-17141",
+                "last-modified": "2026-12-04T04:56:13.716Z",
+                "summary": "Microsoft Exchange Remote Code Execution Vulnerability"
+            }
+        ]
     },
     "15.1.2044.13": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*",
