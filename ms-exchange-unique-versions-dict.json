@@ -3323,5 +3323,13 @@
         "urls": [
             "https://support.microsoft.com/help/5133453"
         ]
+    },
+    "15.2.2562.58": {
+        "name": "Exchange Server SE RTM Dec26SU",
+        "release_date": "December 8, 2026",
+        "build": "15.2.2562.58",
+        "urls": [
+            "https://support.microsoft.com/help/5133455"
+        ]
     }
 }
