@@ -713,14 +713,7 @@
     },
     "15.1.2044.12": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*",
-        "cves": [
-            {
-                "cvss": 8.4,
-                "id": "CVE-2020-17141",
-                "last-modified": "2026-12-04T04:56:13.716Z",
-                "summary": "Microsoft Exchange Remote Code Execution Vulnerability"
-            }
-        ]
+        "cves": []
     },
     "15.1.2044.13": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_17:*:*:*:*:*:*",
@@ -809,14 +802,7 @@
     },
     "15.1.2106.6": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*",
-        "cves": [
-            {
-                "cvss": 8.4,
-                "id": "CVE-2020-17141",
-                "last-modified": "2026-12-04T04:56:13.716Z",
-                "summary": "Microsoft Exchange Remote Code Execution Vulnerability"
-            }
-        ]
+        "cves": []
     },
     "15.1.2106.8": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_18:*:*:*:*:*:*",
@@ -1480,14 +1466,7 @@
     },
     "15.2.659.11": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_6:*:*:*:*:*:*",
-        "cves": [
-            {
-                "cvss": 8.4,
-                "id": "CVE-2020-17141",
-                "last-modified": "2026-12-04T04:56:13.716Z",
-                "summary": "Microsoft Exchange Remote Code Execution Vulnerability"
-            }
-        ]
+        "cves": []
     },
     "15.2.659.12": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_6:*:*:*:*:*:*",
@@ -1576,14 +1555,7 @@
     },
     "15.2.721.6": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_7:*:*:*:*:*:*",
-        "cves": [
-            {
-                "cvss": 8.4,
-                "id": "CVE-2020-17141",
-                "last-modified": "2026-12-04T04:56:13.716Z",
-                "summary": "Microsoft Exchange Remote Code Execution Vulnerability"
-            }
-        ]
+        "cves": []
     },
     "15.2.721.8": {
         "cpe": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_7:*:*:*:*:*:*",
